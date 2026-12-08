@@ -30,7 +30,7 @@ A Windowsos EXE önálló, egyfájlos alkalmazás. A macOS-letöltés egy `.app`
 
 ## Támogatott versenymunkafüzet
 
-A program a mellékelt `2026_677.xlsx` mintamunkafüzet munkalapneveit ellenőrizve ezekkel a Maxi versenyszámokkal működik:
+A munkafüzetnek az alábbi lapneveket kell tartalmaznia a Maxi versenyszámokhoz:
 
 - `KKPI - Nyílt(maxi)`
 - `KKPI - Optika(maxi)`
