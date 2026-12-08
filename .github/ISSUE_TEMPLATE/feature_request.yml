@@ -1,0 +1,26 @@
+name: Fejlesztési ötlet
+description: Új funkció vagy módosítás javaslata
+title: "[Ötlet]: "
+labels: ["enhancement"]
+body:
+  - type: markdown
+    attributes:
+      value: "Ne csatolj valódi versenyzői adatot vagy munkafüzetet."
+  - type: textarea
+    id: need
+    attributes:
+      label: Milyen problémát oldana meg?
+    validations:
+      required: true
+  - type: textarea
+    id: solution
+    attributes:
+      label: Hogyan működjön a javasolt megoldás?
+    validations:
+      required: true
+  - type: textarea
+    id: alternatives
+    attributes:
+      label: Van más elképzelésed?
+    validations:
+      required: false
