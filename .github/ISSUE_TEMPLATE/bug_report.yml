@@ -1,0 +1,46 @@
+name: Hibajelentés
+description: Hiba jelzése az MDLSZ Maxi Gyorspontban
+title: "[Hiba]: "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: "Kérjük, ne tölts fel valódi verseny-munkafüzetet vagy személyes adatot."
+  - type: input
+    id: version
+    attributes:
+      label: Programverzió
+      placeholder: "1.0.0"
+    validations:
+      required: true
+  - type: dropdown
+    id: os
+    attributes:
+      label: Operációs rendszer
+      options:
+        - Windows
+        - macOS Apple Silicon
+        - macOS Intel
+        - Pythonból futtatva
+    validations:
+      required: true
+  - type: textarea
+    id: problem
+    attributes:
+      label: Mi történt?
+      description: Írd le röviden a hibát.
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Lépések a hiba előidézéséhez
+      placeholder: "1. ...\n2. ..."
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: Mit vártál?
+    validations:
+      required: true
