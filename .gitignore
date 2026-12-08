@@ -1,0 +1,26 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Build products
+build/
+dist/
+*.spec
+
+# Competition workbooks and personal data
+*.xls
+*.xlsx
+*.xlsm
+*.bak
+*_idobelyegnaplo.csv
+
+# Local settings and logs
+settings.json
+*.log
+
+# OS/editor files
+.DS_Store
+Thumbs.db
+*.swp
